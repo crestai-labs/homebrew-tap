@@ -7,15 +7,15 @@ class Feld < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/crestai-labs/feld/releases/download/v0.3.0/feld-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a1e3ce663ddaf05a657f31e78e309fce69305a0c5d1276330c38ff0f1d445a0f"
+      url "https://github.com/crestai-labs/feld/releases/download/v0.3.1/feld-v0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "93df3003f9c7f30ca03ac4e498889fcd21889b68f29df2b28c8c574ea601d2b1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/crestai-labs/feld/releases/download/v0.3.0/feld-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d57d0e23be2e3b698749940c303f966122be9985d89921facda5afdc930ebe3d"
+      url "https://github.com/crestai-labs/feld/releases/download/v0.3.1/feld-v0.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4f569f5d5c64f6e226cf27c985da7744865605c27057311ce4a8d75bbcab3972"
     end
   end
 
